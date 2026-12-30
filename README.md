@@ -28,3 +28,7 @@ Example brief: “On white paper, draw a normal-looking sleepy cat in expressive
 - **traditional-2d-animation** — timed action, deformation, redraw/interpolation, review and export
 
 See [CHANGELOG.md](CHANGELOG.md) and [LICENSE](LICENSE). External learning links remain subject to their own terms. Code and original written guidance are MIT-licensed, with no endorsement or warranty. The workflow cannot guarantee artistic results or commercial success.
+
+## Support the project / 自愿支持
+
+The V1.1 skill and its source remain free and MIT-licensed. If you find the project useful, you can voluntarily support future independent animation research and development via [小豆动画实验室 · 爱发电 / Afdian](https://afdian.com/a/xiaodouanimation). Sponsorship is optional; no payment is required to use or download the free skill.
