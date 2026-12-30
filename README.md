@@ -1,21 +1,30 @@
-# Hand-drawn Animation Studio | 手绘动画技能
+# Hand-drawn Animation Studio 1.1 | 手绘动画技能
 
-A reusable Agent Skill for minimalist illustration, gesture drawing, and traditional frame-by-frame 2D animation. It includes drawing techniques, original practice exercises, official/educational resources, and practical animation quality checks. **Free to use and modify under the MIT license.**
-
-一个可以下载的 AI 助手技能包：黑白墨线简笔画、动态速写、逐帧动画、连贯形变和笔迹逐步绘制。避免用照片平移冒充真正动画。
+A free, reusable Agent Skill for black-and-white ink illustration, gesture sketching, and continuous 2D animation. V1.1 focuses on credible ordinary-cat anatomy, contact, ink linework and soft, flowing motion. A skill is instructions and an optional runnable example, not an animation generation model.
 
 ## Download / 下载
 
-- [SKILL.md](SKILL.md): integrated skill, all three disciplines in one file.
-- [animation-studio-modules.zip](animation-studio-modules.zip): three separate complementary skills and detailed references (ink-line-drawing, gesture-sketching, traditional-2d-animation).
-- GitHub **Code → Download ZIP**, or `git clone https://github.com/liujj5572/hand-drawn-animation-skills.git`.
+Download [the complete V1.1 standalone package](hand-drawn-animation-skills-v1.1.zip), then extract it; the archive contains the integrated skill, reference files, runnable example, tests and modules. Alternatively, use GitHub **Code → Download ZIP** for the public repository, which carries a flat copy of the integrated skill and example. To install in Codex-compatible applications, copy the folder under the supported skills directory (usually `$CODEX_HOME/skills/hand-drawn-animation-skills` or `~/.codex/skills/hand-drawn-animation-skills`) or use the application's supported skill-import workflow. The three smaller modular skills are also available in `animation-studio-modules.zip`.
 
-For Codex or compatible tools, install the integrated `SKILL.md` in a directory named `hand-drawn-animation-skills` inside the environment's supported skill directory (commonly `~/.codex/skills/` or `$CODEX_HOME/skills/`). Or unpack the modular ZIP and install the three skill folders individually. The Markdown is also readable as standalone guidance. An environment may restrict writes to its skills directory; follow its supported import procedure.
+## Original runnable demo / 原创示例
 
-## Example / 简单练习
+No reference photos, model calls, paid credits, audio, or copyrighted assets are needed. Python 3.10+ works on Windows, macOS and Linux.
 
-> Use the hand-drawn animation skill. On white paper, draw an original little cat and a sofa stroke by stroke in black ink. When its energy is 1%, flatten the cat like soft dough and let it flow down to the floor. When its energy reaches 100%, bring color into its silhouette and let it rise and rebound. Make a silent pencil test and check continuous contour motion instead of switching still images.
+```sh
+python -m pip install -r requirements.txt
+python organic_crawl.py --out crawl-output
+python organic_crawl.py --check-only
+```
 
-The skill is a workflow, not a video model and not a guarantee of output quality. No API keys, external executable, private images or existing animation characters are bundled. External resources are linked for further study and remain subject to their own terms.
+(When using the complete standalone archive rather than the flat repository, use `python scripts/organic_crawl.py` instead.)
 
-MIT — [LICENSE](LICENSE).
+The demo creates a four-paw, low-energy crawling cat using original procedural ink paths and a continuously warped mesh. Outputs: `crawl.gif`, `contact.png`, `key.png` and `quality.json`. Inspect the contact sheet and watch the GIF; numeric checks do not certify art quality. This example is interpolated digital ink, not individually drawn cels.
+
+Example brief: “On white paper, draw a normal-looking sleepy cat in expressive black ink. Give each paw an independent stance and reach. Move the shoulder first; let the spine and hips follow softly while the belly stays low. Make a silent continuous-motion test, then inspect the silhouettes and paw contacts.”
+
+## Modules
+- **ink-line-drawing** — deliberate lines, silhouette, recognizable character design
+- **gesture-sketching** — anatomy, low-energy body language, believable contact
+- **traditional-2d-animation** — timed action, deformation, redraw/interpolation, review and export
+
+See [CHANGELOG.md](CHANGELOG.md) and [LICENSE](LICENSE). External learning links remain subject to their own terms. Code and original written guidance are MIT-licensed, with no endorsement or warranty. The workflow cannot guarantee artistic results or commercial success.
